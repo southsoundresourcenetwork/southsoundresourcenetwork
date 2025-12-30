@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>South Sound Resource Network</title>
+<style>
+  :root{
+    --ink:#0f172a; --sub:#334155; --muted:#64748b;
+    --sky:#0284c7; --bg:#ffffff; --wash:#f1f5f9; --line:#e2e8f0;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"Apple Color Emoji","Segoe UI Emoji",sans-serif;color:var(--ink);background:var(--bg);line-height:1.5}
+  header{position:sticky;top:0;background:#fff;border-bottom:1px solid #e2e8f0;padding:16px 20px;z-index:10}
+  header h1{margin:0;font-size:20px}
+  header p{margin:0;color:var(--muted);font-size:13px}
+  main{display:block}
+  section{padding:32px 20px}
+  .container{max-width:960px;margin:0 auto}
+  .hero h2{font-size:28px;margin:0 0 8px}
+  .hero p{color:var(--sub);margin:0}
+  .wash{background:var(--wash);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  h2{margin:0 0 8px;font-size:24px}
+  p, li{color:var(--sub)}
+  ul{margin:12px 0 0 16px}
+  footer{background:var(--ink);color:#fff;text-align:center;padding:24px}
+  a{color:var(--sky);text-decoration:none}
+  a:hover{text-decoration:underline}
+  /* simple logo mark */
+  .mark{display:inline-block;width:36px;height:36px;vertical-align:middle;margin-right:8px}
+  .circle{fill:none;stroke:var(--ink);stroke-width:2}
+  .wave1{fill:none;stroke:#0ea5e9;stroke-width:3}
+  .wave2{fill:none;stroke:#22c55e;stroke-width:3;opacity:.9}
+</style>
+</head>
+<body>
+<header>
+  <div class="container">
+    <svg class="mark" viewBox="0 0 64 64" aria-hidden="true">
+      <circle class="circle" cx="32" cy="32" r="30"></circle>
+      <path class="wave1" d="M8 38c6 0 10-6 16-6s10 6 16 6 10-6 16-6"></path>
+      <path class="wave2" d="M8 46c6 0 10-6 16-6s10 6 16 6 10-6 16-6"></path>
+    </svg>
+    <h1 style="display:inline-block;vertical-align:middle">South Sound Resource Network</h1>
+    <p>Access • Connection • Empowerment</p>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="container">
+      <h2>Connecting people with resources across the South Sound</h2>
+      <p>We’re a community‑driven network improving access to education, basic needs, and empowerment opportunities—especially for underrepresented neighbors in the South Sound region.</p>
+    </div>
+  </section>
+
+  <section class="wash">
+    <div class="container">
+      <h2>Mission</h2>
+      <p>The South Sound Resource Network connects individuals and families to the services, education, and support they need to thrive. We work to reduce barriers, amplify inclusion, and expand access—prioritizing underrepresented communities.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <h2>Programs</h2>
+      <ul>
+        <li>Resource Navigation &amp; Referrals</li>
+        <li>Community Education &amp; Workshops</li>
+        <li>Mutual Aid &amp; Basic Needs Support</li>
+        <li>Focus on Underrepresented Populations</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="wash">
+    <div class="container">
+      <h2>Community Service Verification Letters</h2>
+      <p>We provide official letters confirming volunteer hours completed within the past year. Letters include volunteer name, total hours, dates of service, and supervisor contact.</p>
+      <p>📧 <a href="mailto:southsoundresourcenetwork@gmail.com">southsoundresourcenetwork@gmail.com</a></p>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p style="margin:0">© <span id="year"></span> South Sound Resource Network — Tacoma, WA</p>
+  <p style="margin:0;font-size:14px">Contact: <a href="mailto:southsoundresourcenetwork@gmail.com" style="color:#38bdf8">southsoundresourcenetwork@gmail.com</a></p>
+</footer>
+
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>
